@@ -1,0 +1,4 @@
+[package]
+name = "monolith-mixer"
+version.workspace = true
+edition.workspace = true

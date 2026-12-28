@@ -1,0 +1,8 @@
+[package]
+name = "monolith-ui"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+iced = { workspace = true }
+monolith-dsp = { path = "../dsp" }

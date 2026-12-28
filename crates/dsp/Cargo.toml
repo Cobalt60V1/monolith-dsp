@@ -1,0 +1,7 @@
+[package]
+name = "monolith-dsp"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+nnnoiseless = { workspace = true }

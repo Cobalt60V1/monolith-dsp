@@ -1,0 +1,11 @@
+[package]
+name = "monolith-audio-io"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+cpal = { workspace = true }
+ringbuf = { workspace = true }
+rustfft = { workspace = true }
+symphonia = { workspace = true }
+monolith-dsp = { path = "../dsp" }

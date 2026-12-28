@@ -1,0 +1,16 @@
+[package]
+name = "monolith-app"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+iced = { workspace = true }
+rfd = { workspace = true }
+tray-icon = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+ureq = { workspace = true }
+monolith-ui = { path = "../ui" }
+monolith-dsp = { path = "../dsp" }
+monolith-audio-io = { path = "../audio_io" }
+monolith-mixer = { path = "../mixer" }
